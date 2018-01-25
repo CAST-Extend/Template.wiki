@@ -63,4 +63,7 @@ In this section we list the most significant functional limitations that may aff
 * Limitation 1
 * Limitation 2
 
+# Release notes
+
+
 
