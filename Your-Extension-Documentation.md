@@ -65,8 +65,10 @@ In this section we list the most significant functional limitations that may aff
 
 # Release notes
 ## Version 1
-## Version 2
+ Add the list of features and bug fixing between this version and the next
 
+## Version 2
+Add the list of features and bug fixing between this version and the next
 
 
 
